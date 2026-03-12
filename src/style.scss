@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    width: 100%;
+    place-items: center;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    max-width: none;
+    margin: 0;
+    padding: 40px;
+}
+
+.apagada {
+    height: 100%;
+    width: 100%;
+    background: rgb(21, 21, 21);
+}
+
+.acesa {
+    height: 100%;
+    width: 100%;
+    background: #fdffdb73;
+}
